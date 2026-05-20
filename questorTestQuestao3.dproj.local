@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/14 10:11:25.000.255,=C:\Users\Roberto Marujo\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/29 15:56:51.000.643,=C:\Users\Roberto Marujo\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/19 21:14:52.000.769,=C:\Users\Roberto Marujo\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/19 21:16:25.000.510,C:\Users\Roberto Marujo\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Projetos\Delphi\QUESTOR\questorQuestao2\uQuestao3.dfm</Transaction>
+    <Transaction>2026/05/19 21:16:25.000.510,C:\Users\Roberto Marujo\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Projetos\Delphi\QUESTOR\questorQuestao2\uQuestao3.pas</Transaction>
+    <Transaction>2026/05/19 21:17:24.000.916,C:\Users\Roberto Marujo\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Projetos\Delphi\QUESTOR\questorQuestao2\questorTestQuestao3.dproj</Transaction>
+    <Transaction>2026/05/19 21:17:37.000.493,=C:\Projetos\Delphi\QUESTOR\questorQuestao2\Unit1.pas</Transaction>
+    <Transaction>2026/05/19 21:23:47.000.799,C:\Projetos\Delphi\QUESTOR\questorQuestao2\Unit1.pas=C:\Projetos\Delphi\QUESTOR\questorQuestao2\entity\questorQuestao2.entity.PRODUTO.pas</Transaction>
+    <Transaction>2026/05/19 22:41:22.000.189,=C:\Projetos\Delphi\QUESTOR\questorQuestao2\entity\QuestorQuestao2.Entity.Connection.pas</Transaction>
+    <Transaction>2026/05/20 14:53:42.864,=C:\Projetos\Delphi\QUESTOR\questorQuestao2\Unit1.pas</Transaction>
+    <Transaction>2026/05/20 15:01:24.414,C:\Projetos\Delphi\QUESTOR\questorQuestao2\entity\questorQuestao2.entity.PRODUTOREGRA.pas=C:\Projetos\Delphi\QUESTOR\questorQuestao2\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

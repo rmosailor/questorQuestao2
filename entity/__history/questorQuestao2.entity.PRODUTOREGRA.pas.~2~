@@ -1,0 +1,83 @@
+unit questorQuestao2.entity.PRODUTOREGRA;
+
+interface
+
+uses
+  SysInit;
+
+type
+  TProdutoRegra = class
+    private
+      fId: Integer;
+      fMensagem: string;
+
+      function GetId: Integer;
+
+      function GetMensagem: string;
+      procedure SetMensagem(const Value: string);
+
+    public
+      property Id: Integer read GetId;
+      property Mensagem: string read GetMensagem write SetMensagem;
+
+      function ValidaDados: Boolean;
+      procedure GravaDados;
+  end;
+
+implementation
+
+uses
+  System.SysUtils, FireDAC.Comp.Client;
+
+{ TProdutoRegra }
+
+function TProdutoRegra.ValidaDados: Boolean;
+begin
+  Result := False;
+  if fMensagem = EmptyStr then
+    raise Exception.Create('Mensagem não informada');
+
+  Result := True;
+
+end;
+
+procedure TProdutoRegra.GravaDados;
+var
+  qry: TFDQuery;
+begin
+  if not ValidaDados then
+    Exit;
+
+  qry := TFDQuery.Create(nil);
+  try
+    try
+      qry.Close;
+      qry.SQL.Clear;
+      qry.SQL.Add('insert into PRODUTOREGRA (Mensagem, :Mensagem)');
+      qry.Params[0].AsString := fMensagem;
+      qry.ExecSQL;
+    except
+      raise Exception.Create('Não foi possível gravar o registro da regra');
+    end;
+  finally
+    qry.Close;
+    qry.Free;
+  end;
+end;
+
+function TProdutoRegra.GetId: Integer;
+begin
+  Result := fId;
+end;
+
+function TProdutoRegra.GetMensagem: string;
+begin
+  Result := fMensagem;
+end;
+
+procedure TProdutoRegra.SetMensagem(const Value: string);
+begin
+  fMensagem := Value;
+end;
+
+end.

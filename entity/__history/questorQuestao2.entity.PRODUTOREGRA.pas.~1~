@@ -1,0 +1,58 @@
+unit questorQuestao2.entity.PRODUTOREGRA;
+
+interface
+
+uses
+  SysInit;
+
+type
+  TProdutoRegra = class
+    private
+      fId: Integer;
+      fMensagem: string;
+
+      function GetId: Integer;
+
+      function GetMensagem: string;
+      procedure SetMensagem(const Value: string);
+
+    public
+      property Id: Integer read GetId;
+      property Mensagem: string read GetMensagem write SetMensagem;
+
+      function ValidaDados: Boolean;
+  end;
+
+implementation
+
+uses
+  System.SysUtils;
+
+{ TProdutoRegra }
+
+function TProdutoRegra.ValidaDados: Boolean;
+begin
+  Result := False;
+  if fMensagem = EmptyStr then
+    raise Exception.Create('Mensagem não informada');
+
+  Result := True;
+
+end;
+
+function TProdutoRegra.GetId: Integer;
+begin
+  Result := fId;
+end;
+
+function TProdutoRegra.GetMensagem: string;
+begin
+  Result := fMensagem;
+end;
+
+procedure TProdutoRegra.SetMensagem(const Value: string);
+begin
+  fMensagem := Value;
+end;
+
+end.

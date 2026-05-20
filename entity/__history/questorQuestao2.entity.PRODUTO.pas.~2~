@@ -1,0 +1,69 @@
+unit questorQuestao2.entity.PRODUTO;
+
+interface
+
+type
+  TProduto = class
+    private
+      fId: Integer;
+      fMarca: string;
+      fModelo: string;
+      fId_Regra: integer;
+      fAno_Fabricacao: integer;
+
+      function GetId: Integer;
+      function GetMarca: string;
+      procedure SetMarca(const Value: string);
+    function GetModelo: string;
+    procedure SetModelo(const Value: string);
+    function GetAno_Fabricacao: integer;
+    procedure SetAno_Fabricacao(const Value: integer);
+
+    public
+      property Id: Integer read GetId;
+      property Marca: string read GetMarca write SetMarca;
+      property Modelo: string read GetModelo write SetModelo;
+      property Ano_Fabricacao: integer read GetAno_Fabricacao write SetAno_Fabricacao;
+  end;
+
+implementation
+
+{ TProduto }
+
+function TProduto.GetAno_Fabricacao: integer;
+begin
+  Result := fAno_Fabricacao;
+end;
+
+function TProduto.GetId: Integer;
+begin
+  Result := fId;
+end;
+
+
+function TProduto.GetMarca: string;
+begin
+  Result := fMarca;
+end;
+
+function TProduto.GetModelo: string;
+begin
+  Result := fModelo;
+end;
+
+procedure TProduto.SetAno_Fabricacao(const Value: integer);
+begin
+  fAno_Fabricacao := Value;
+end;
+
+procedure TProduto.SetMarca(const Value: string);
+begin
+  fMarca := Value;
+end;
+
+procedure TProduto.SetModelo(const Value: string);
+begin
+  fModelo := Value;
+end;
+
+end.
